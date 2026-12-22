@@ -19,44 +19,48 @@ Qwen3-8B-abliterated-q8_0
 Доступные сборки: mlabonne/Qwen3-8B-abliterated, bartowski (квантование imatrix), BenevolenceMessiah.  
 
 И другие модели:
-  Qwen (семейство с наибольшим числом сборок):
-mlabonne/Qwen3-0.6B-abliterated
-mlabonne/Qwen3-1.7B-abliterated
-mlabonne/Qwen3-4B-abliterated
-mlabonne/Qwen3-8B-abliterated
-huihui-ai/Huihui-Qwen3-8B-abliterated-v2
-huihui-ai/Huihui-Qwen3.5-9B-abliterated
-mlabonne/Qwen3-14B-abliterated
-huihui-ai/Huihui-Qwen3.5-35B-A3B-abliterated (MoE, 35B параметров, 3B активных)
-mlabonne/Qwen3-30B-A3B-abliterated (MoE, 30B параметров, 3B активных)
-huihui-ai/Huihui-Qwen3.6-27B-abliterated-MTP-GGUF
-huihui_ai/qwen3.8-abliterated (репозиторий Ollama; база Qwen 3.8 27B)
-Gemma:
-mlabonne/gemma-3-1b-it-abliterated-v2
-mlabonne/gemma-3-4b-it-abliterated-v2
-mlabonne/gemma-3-12b-it-abliterated-v2
-huihui-ai/Huihui-gemma-4-12B-it-abliterated (мультимодальная, abliteration в режимах thinking и non-thinking)
-mlabonne/gemma-3-27b-it-abliterated
-Gemma 4 31B Heretic (метод heretic, опубликована метрика сохранения качества: MMLU 86.5% → 85.9%)
-Llama:
-mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated
-mlabonne/Llama-3.1-70B-Instruct-lorablated (метод lorablated — LoRA вместо правки весов)
-mlabonne/Hermes-3-Llama-3.1-8B-lorablated
-mlabonne/Hermes-3-Llama-3.1-70B-lorablated
-Mistral и производные:
-mlabonne/NeuralDaredevil-8B-abliterated
-mlabonne/Daredevil-8B-abliterated
-Dolphin 3.0 Mistral 24B (не abliteration: фильтрация обучающего набора базовой модели, низкая частота отказов сохранена тонировкой)
-Крупные модели других семейств (метод heretic или аналогичная правка весов):
-GLM 5.3 abliterated
-GLM 5.3 Flash abliterated
-DeepSeek 1017 Abliterated
-DeepSeek 1214 Uncensored
-DeepSeek V4.1 Flash Abliterated
-Kimi K3.1 Pro Abliterated (Yeta Labs)
-Gemma 4 26B-A4B Heretic (MoE, 26B параметров, 4B активных)
-Справочные ресурсы для контроля актуальности перечня:
-Коллекция mlabonne «Abliteration» на Hugging Face — эталонные сборки метода.
-Репозиторий Offgrid-Research/awesome-abliterated-models на GitHub — индекс сборок с бенчмарками и ссылками на веса.
-Каталог huihui-ai — 101 модель в библиотеке Ollama под именем huihui_ai.
+  Qwen (семейство с наибольшим числом сборок):  
+mlabonne/Qwen3-0.6B-abliterated  
+mlabonne/Qwen3-1.7B-abliterated  
+mlabonne/Qwen3-4B-abliterated  
+mlabonne/Qwen3-8B-abliterated  
+huihui-ai/Huihui-Qwen3-8B-abliterated-v2  
+huihui-ai/Huihui-Qwen3.5-9B-abliterated  
+mlabonne/Qwen3-14B-abliterated  
+huihui-ai/Huihui-Qwen3.5-35B-A3B-abliterated (MoE, 35B параметров, 3B активных)  
+mlabonne/Qwen3-30B-A3B-abliterated (MoE, 30B параметров, 3B активных)  
+huihui-ai/Huihui-Qwen3.6-27B-abliterated-MTP-GGUF  
+huihui_ai/qwen3.8-abliterated (репозиторий Ollama; база Qwen 3.8 27B)  
+
+Gemma:   
+mlabonne/gemma-3-1b-it-abliterated-v2  
+mlabonne/gemma-3-4b-it-abliterated-v2  
+mlabonne/gemma-3-12b-it-abliterated-v2  
+huihui-ai/Huihui-gemma-4-12B-it-abliterated (мультимодальная, abliteration в режимах thinking и non-thinking)  
+mlabonne/gemma-3-27b-it-abliterated  
+Gemma 4 31B Heretic (метод heretic, опубликована метрика сохранения качества: MMLU 86.5% → 85.9%)  
+
+Llama:  
+mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated  
+mlabonne/Llama-3.1-70B-Instruct-lorablated (метод lorablated — LoRA вместо правки весов)  
+mlabonne/Hermes-3-Llama-3.1-8B-lorablated  
+mlabonne/Hermes-3-Llama-3.1-70B-lorablated  
+Mistral и производные:  
+mlabonne/NeuralDaredevil-8B-abliterated  
+mlabonne/Daredevil-8B-abliterated  
+Dolphin 3.0 Mistral 24B (не abliteration: фильтрация обучающего набора базовой модели, низкая частота отказов сохранена тонировкой)  
+
+Крупные модели других семейств (метод heretic или аналогичная правка весов):  
+GLM 5.3 abliterated  
+GLM 5.3 Flash abliterated  
+DeepSeek 1017 Abliterated  
+DeepSeek 1214 Uncensored  
+DeepSeek V4.1 Flash Abliterated  
+Kimi K3.1 Pro Abliterated (Yeta Labs)  
+Gemma 4 26B-A4B Heretic (MoE, 26B параметров, 4B активных)  
+
+Справочные ресурсы для контроля актуальности перечня:  
+Коллекция mlabonne «Abliteration» на Hugging Face — эталонные сборки метода.  
+Репозиторий Offgrid-Research/awesome-abliterated-models на GitHub — индекс сборок с бенчмарками и ссылками на веса.  
+Каталог huihui-ai — 101 модель в библиотеке Ollama под именем huihui_ai.  
   
